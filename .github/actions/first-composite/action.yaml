@@ -5,7 +5,10 @@ runs:
  steps:
    - name: build
      run: echo "build"
+     shell: bash
    - name: test
      run: echo "test"
+     shell: bash
    - name: deploy
      run: echo "deploy"
+     shell: bash
