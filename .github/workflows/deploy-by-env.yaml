@@ -1,0 +1,25 @@
+name: deploy
+on:
+  workflow_dispatch:
+jobs:
+  dev:
+    runs-on: ubuntu-latest
+    environment:
+      name: dev
+    steps:
+      - name: devdeploy
+        run: echo "dev deploy"
+  uat:
+    runs-on: ubuntu-latest
+    environment:
+      name: uat
+    steps:
+      - name: uat deploy
+        run: echo "uat deployment"
+  prod:
+    runs-on: ubuntu-latest
+    environment:
+      name: prod
+    steps:
+      - name: Prod deploy
+        run: echo "prod deployment"
