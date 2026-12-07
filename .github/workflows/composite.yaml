@@ -1,0 +1,13 @@
+name: composite
+on:
+  workflow_dispatch:
+jobs:
+  composite:
+     runs-on: ubuntu-latest
+     steps:
+       - name: checkout
+         run: echo "checkout"
+       
+       - name: building
+         id: compsite
+         uses: ./.github/actions/first-composit.yaml
