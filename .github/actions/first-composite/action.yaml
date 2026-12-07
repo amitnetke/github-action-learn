@@ -1,0 +1,11 @@
+name: first composit
+description: first composit
+runs:
+ using: 'composite'
+ steps:
+   - name: build
+     run: echo "build"
+   - name: test
+     run: echo "test"
+   - name: deploy
+     run: echo "deploy"
