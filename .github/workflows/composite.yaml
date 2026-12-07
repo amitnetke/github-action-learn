@@ -9,5 +9,5 @@ jobs:
          run: echo "checkout"
        
        - name: building
-         id: compsite
-         uses: ./.github/actions/first-composit.yaml
+         id: composite
+         uses: ./.github/action/first-composit.yaml
