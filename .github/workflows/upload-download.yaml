@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 jobs:
   upload:
-    runs_on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: checkout
         uses: actions/checkout@v4
@@ -18,7 +18,7 @@ jobs:
           path: .
 
   download:
-    runs_on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: download
         uses: actions/download-artifact@v4
