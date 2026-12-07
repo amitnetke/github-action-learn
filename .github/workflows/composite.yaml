@@ -10,4 +10,4 @@ jobs:
        
        - name: building
          id: composite
-         uses: ./.github/action/first-composit.yaml
+         uses: ./.github/actions/first-composit.yaml
