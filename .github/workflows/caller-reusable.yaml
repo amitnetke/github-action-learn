@@ -1,0 +1,7 @@
+name: caller reuable
+on:
+  workflow_dispatch: 
+jobs:
+  trigger-reusable:
+    uses: ./.github/workflows/reuable-workflow.yaml
+    
