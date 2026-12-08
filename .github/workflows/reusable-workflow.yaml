@@ -1,6 +1,6 @@
 name: resuable workflow
 on:
-  workflow_dispatch:
+  workflow_call:
 jobs:
   reusable:
     runs-on: ubuntu-latest
