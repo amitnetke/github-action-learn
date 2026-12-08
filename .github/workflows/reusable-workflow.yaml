@@ -1,0 +1,11 @@
+name: resuable workflow
+on:
+  workflow_dispatch:
+jobs:
+  reusable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        run: echo "checkout"
+      - name: Build
+        run: echo "build"
