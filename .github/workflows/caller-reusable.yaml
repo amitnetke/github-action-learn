@@ -3,5 +3,5 @@ on:
   workflow_dispatch: 
 jobs:
   trigger-reusable:
-    uses: ./.github/workflows/reuable-workflow.yaml
+    uses: ./.github/workflows/reusable-workflow.yaml
     
